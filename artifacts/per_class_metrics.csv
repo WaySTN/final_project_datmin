@@ -1,0 +1,13 @@
+model,label,precision,recall,f1,support
+Baseline (kelas mayoritas),negatif,0.0,0.0,0.0,524
+Baseline (kelas mayoritas),netral,0.0,0.0,0.0,141
+Baseline (kelas mayoritas),positif,0.5436,1.0,0.7043,792
+Naive Bayes (Complement),negatif,0.7859,0.9389,0.8557,524
+Naive Bayes (Complement),netral,0.84,0.1489,0.253,141
+Naive Bayes (Complement),positif,0.8834,0.899,0.8911,792
+SVM (Linear),negatif,0.8703,0.9218,0.8953,524
+SVM (Linear),netral,0.6639,0.5603,0.6077,141
+SVM (Linear),positif,0.9259,0.9154,0.9206,792
+Logistic Regression,negatif,0.8486,0.9198,0.8828,524
+Logistic Regression,netral,0.5687,0.6454,0.6047,141
+Logistic Regression,positif,0.9479,0.8725,0.9086,792

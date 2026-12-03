@@ -1,0 +1,98 @@
+{
+  "Baseline (kelas mayoritas)": {
+    "labels": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "matrix": [
+      [
+        0,
+        0,
+        524
+      ],
+      [
+        0,
+        0,
+        141
+      ],
+      [
+        0,
+        0,
+        792
+      ]
+    ]
+  },
+  "Naive Bayes (Complement)": {
+    "labels": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "matrix": [
+      [
+        492,
+        1,
+        31
+      ],
+      [
+        57,
+        21,
+        63
+      ],
+      [
+        77,
+        3,
+        712
+      ]
+    ]
+  },
+  "SVM (Linear)": {
+    "labels": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "matrix": [
+      [
+        483,
+        15,
+        26
+      ],
+      [
+        30,
+        79,
+        32
+      ],
+      [
+        42,
+        25,
+        725
+      ]
+    ]
+  },
+  "Logistic Regression": {
+    "labels": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "matrix": [
+      [
+        482,
+        24,
+        18
+      ],
+      [
+        30,
+        91,
+        20
+      ],
+      [
+        56,
+        45,
+        691
+      ]
+    ]
+  }
+}

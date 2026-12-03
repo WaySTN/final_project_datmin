@@ -1,0 +1,26 @@
+{
+  "n_rows": 10000,
+  "n_cols": 4,
+  "missing": {
+    "reviewId": 0,
+    "content": 0,
+    "at": 0,
+    "appVersion": 1731
+  },
+  "n_empty_text": 0,
+  "n_duplicate_text": 1952,
+  "date_min": "2024-04-01 02:49:44",
+  "date_max": "2026-11-24 09:13:09",
+  "word_mean": 9.85,
+  "word_median": 5.0,
+  "word_std": 12.14,
+  "word_max": 96,
+  "char_mean": 61.81,
+  "pct_le_2_words": 29.1,
+  "pct_le_5_words": 50.2,
+  "by_year": {
+    "2024": 1510,
+    "2025": 3958,
+    "2026": 4532
+  }
+}

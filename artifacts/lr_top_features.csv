@@ -1,0 +1,76 @@
+label,rank,term,coef
+negatif,1,error,9.3369
+negatif,2,lama,6.0429
+negatif,3,tidak bisa,5.9654
+negatif,4,tolong,5.6988
+negatif,5,kurang,5.3782
+negatif,6,lemot,5.2707
+negatif,7,kenapa,5.0771
+negatif,8,malah,4.6839
+negatif,9,ribet,4.631
+negatif,10,belum,4.5847
+negatif,11,gagal,4.5074
+negatif,12,tidak,4.2628
+negatif,13,susah,4.1197
+negatif,14,pending,4.0997
+negatif,15,jelek,4.0145
+negatif,16,salah,4.0096
+negatif,17,buruk,4.0094
+negatif,18,parah,3.8949
+negatif,19,tapi,3.782
+negatif,20,lambat,3.7407
+negatif,21,menunggu,3.5829
+negatif,22,gangguan,3.5384
+negatif,23,bug,3.4931
+negatif,24,maintenance,3.4101
+negatif,25,rugi,3.3031
+netral,1,hp sulit,3.5363
+netral,2,belakang,3.4035
+netral,3,tapi verifikasi,3.3681
+netral,4,kenapa beli,3.1833
+netral,5,oke buat,3.01
+netral,6,tidak kena,2.9906
+netral,7,bandar,2.9713
+netral,8,verifikasi belum,2.8642
+netral,9,portofolio tidak,2.8524
+netral,10,tidak tau,2.8092
+netral,11,kualitas,2.7888
+netral,12,bagus tapi,2.7273
+netral,13,padahal jaringan,2.7113
+netral,14,tangan lambat,2.6793
+netral,15,lebih tingkat,2.674
+netral,16,error jam,2.6597
+netral,17,buat orang,2.6427
+netral,18,belum acc,2.6397
+netral,19,bisa pakai,2.632
+netral,20,inti,2.6056
+netral,21,pemberitahuan,2.5961
+netral,22,tampilanny,2.5664
+netral,23,laporan,2.5657
+netral,24,tidak sulit,2.5005
+netral,25,forex,2.4422
+positif,1,bagus,11.2886
+positif,2,terbaik,7.6089
+positif,3,mantap,7.4647
+positif,4,lengkap,7.3247
+positif,5,terimakasih,6.887
+positif,6,cepat,6.4439
+positif,7,membantu,5.7272
+positif,8,best,5.6764
+positif,9,oke,5.6261
+positif,10,good,5.4246
+positif,11,enak,5.2295
+positif,12,mudah,5.0939
+positif,13,cuan,4.8001
+positif,14,memudahkan,4.7988
+positif,15,top,4.6417
+positif,16,gampang,4.2592
+positif,17,suka,4.2516
+positif,18,cocok,3.9907
+positif,19,simple,3.9616
+positif,20,ramah,3.8767
+positif,21,nice,3.8066
+positif,22,lancar,3.7437
+positif,23,paham,3.67
+positif,24,terpercaya,3.6694
+positif,25,luarbiasa,3.6419

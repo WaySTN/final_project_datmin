@@ -1,0 +1,19 @@
+{
+  "n_final": 7287,
+  "n_train": 5830,
+  "n_test": 1457,
+  "gold_in_test": 300,
+  "gold_in_train": 0,
+  "zero_match_pct_pre_stem": 7.53,
+  "protected_stem_words": 85,
+  "train_dist": {
+    "negatif": 2098,
+    "netral": 562,
+    "positif": 3170
+  },
+  "test_dist": {
+    "negatif": 524,
+    "netral": 141,
+    "positif": 792
+  }
+}

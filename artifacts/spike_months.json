@@ -1,0 +1,47 @@
+[
+  {
+    "bulan": "2025-11",
+    "n_raw": 943,
+    "n_clean": 839,
+    "positif": 147,
+    "netral": 46,
+    "negatif": 646,
+    "pct_positif": 17.5,
+    "pct_negatif": 77.0,
+    "top_versions": {
+      "3.15.9": 407,
+      "tidak diketahui": 167,
+      "3.15.8": 92
+    }
+  },
+  {
+    "bulan": "2026-01",
+    "n_raw": 542,
+    "n_clean": 437,
+    "positif": 175,
+    "netral": 44,
+    "negatif": 218,
+    "pct_positif": 40.0,
+    "pct_negatif": 49.9,
+    "top_versions": {
+      "3.17.3": 273,
+      "tidak diketahui": 72,
+      "3.18.0": 48
+    }
+  },
+  {
+    "bulan": "2026-04",
+    "n_raw": 1930,
+    "n_clean": 1221,
+    "positif": 962,
+    "netral": 118,
+    "negatif": 141,
+    "pct_positif": 78.8,
+    "pct_negatif": 11.5,
+    "top_versions": {
+      "3.20.0": 511,
+      "3.19.7": 291,
+      "tidak diketahui": 166
+    }
+  }
+]

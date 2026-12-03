@@ -1,0 +1,4 @@
+model,cv_f1_macro_mean,cv_f1_macro_std,best_params,waktu_detik
+Naive Bayes (Complement),0.6664,0.0198,"{""clf__alpha"": ""0.3"", ""tfidf__char"": ""pakai"", ""tfidf__word__ngram_range"": ""(1, 2)""}",8.6
+SVM (Linear),0.7917,0.0069,"{""clf__C"": ""1.0"", ""tfidf__char"": ""drop"", ""tfidf__word__ngram_range"": ""(1, 2)""}",4.8
+Logistic Regression,0.7876,0.0131,"{""clf__C"": ""1"", ""tfidf__char"": ""pakai"", ""tfidf__word__ngram_range"": ""(1, 2)""}",11.5

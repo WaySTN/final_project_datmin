@@ -1,0 +1,8 @@
+topik,jumlah_ulasan,persen_korpus,positif,netral,negatif,pct_positif,pct_netral,pct_negatif,net_sentiment
+"UI/UX, Kemudahan & Ramah Pemula",1808,24.81,1598,80,130,88.4,4.4,7.2,81.2
+Kelengkapan Fitur Analitik & Trading,1120,15.37,868,50,202,77.5,4.5,18.0,59.5
+Stabilitas Sistem & Error Jam Perdagangan,906,12.43,75,18,813,8.3,2.0,89.7,-81.5
+Permintaan Pengembangan Fitur Baru,725,9.95,425,90,210,58.6,12.4,29.0,29.7
+"Transaksi RDN, Deposit & Withdrawal",722,9.91,187,41,494,25.9,5.7,68.4,-42.5
+Layanan & Responsivitas Customer Service,586,8.04,240,36,310,41.0,6.1,52.9,-11.9
+"Onboarding, Registrasi & Verifikasi Akun",511,7.01,58,38,415,11.4,7.4,81.2,-69.9

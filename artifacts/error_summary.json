@@ -1,0 +1,42 @@
+{
+  "n_errors": 170,
+  "n_test": 1457,
+  "error_rate_pct": 11.67,
+  "err_pct_kontras": 20.0,
+  "err_pct_negasi": 37.6,
+  "err_pct_skor_tipis": 57.1,
+  "test_pct_kontras": 12.6,
+  "test_pct_skor_tipis": 19.1,
+  "error_pairs": [
+    {
+      "label": "negatif",
+      "pred": "netral",
+      "count": 15
+    },
+    {
+      "label": "negatif",
+      "pred": "positif",
+      "count": 26
+    },
+    {
+      "label": "netral",
+      "pred": "negatif",
+      "count": 30
+    },
+    {
+      "label": "netral",
+      "pred": "positif",
+      "count": 32
+    },
+    {
+      "label": "positif",
+      "pred": "negatif",
+      "count": 42
+    },
+    {
+      "label": "positif",
+      "pred": "netral",
+      "count": 25
+    }
+  ]
+}

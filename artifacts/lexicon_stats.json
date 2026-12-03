@@ -1,0 +1,10 @@
+{
+  "inset_pos": 3609,
+  "inset_neg": 6609,
+  "inset_overlap": 1142,
+  "inset_unique": 9071,
+  "domain_overrides": 131,
+  "stopwords_removed": 48,
+  "neutral_removed": 169,
+  "final_size": 8712
+}

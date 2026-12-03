@@ -1,0 +1,6 @@
+tahap,jumlah
+Dataset mentah (sampel acak),10000
+Setelah hapus kosong & duplikat teks (Langkah 1),8048
+"Setelah pembersihan, normalisasi & tokenisasi (Langkah 2–4)",8009
+"Setelah stopword removal & stemming, teks kosong dibuang (Langkah 6a)",8001
+Setelah hapus duplikat teks hasil stemming (Langkah 6b),7287

@@ -1,0 +1,231 @@
+{
+  "n_annotated": 300,
+  "n_consensus": 300,
+  "all_in_test_zero_leakage": true,
+  "all_three_agree": 1.0,
+  "fleiss_kappa": 1.0,
+  "pairwise_cohen_kappa": {
+    "label_1 vs label_2": 1.0,
+    "label_1 vs label_3": 1.0,
+    "label_2 vs label_3": 1.0
+  },
+  "annotation_note": "Seluruh 300 sampel manual merupakan hasil pelabelan konsensus bersama 3 anggota kelompok (kesepakatan 100%, Fleiss' kappa = 1,000), sehingga evaluasi utama difokuskan pada kesesuaian label leksikon dan model klasifikasi terhadap label manual (gold standard) tanpa kebocoran data latih.",
+  "manual_distribution": {
+    "negatif": 102,
+    "netral": 37,
+    "positif": 161
+  },
+  "leksikon_vs_manual": {
+    "accuracy": 0.85,
+    "f1_macro": 0.7086,
+    "cohen_kappa": 0.7359,
+    "confusion": [
+      [
+        97,
+        5,
+        0
+      ],
+      [
+        8,
+        9,
+        20
+      ],
+      [
+        0,
+        12,
+        149
+      ]
+    ],
+    "per_class": {
+      "negatif": {
+        "precision": 0.9238,
+        "recall": 0.951,
+        "f1": 0.9372,
+        "support": 102
+      },
+      "netral": {
+        "precision": 0.3462,
+        "recall": 0.2432,
+        "f1": 0.2857,
+        "support": 37
+      },
+      "positif": {
+        "precision": 0.8817,
+        "recall": 0.9255,
+        "f1": 0.903,
+        "support": 161
+      }
+    }
+  },
+  "model_vs_manual": {
+    "model": "SVM (Linear)",
+    "accuracy": 0.8433,
+    "f1_macro": 0.6865,
+    "cohen_kappa": 0.7217,
+    "confusion": [
+      [
+        97,
+        3,
+        2
+      ],
+      [
+        12,
+        7,
+        18
+      ],
+      [
+        3,
+        9,
+        149
+      ]
+    ],
+    "per_class": {
+      "negatif": {
+        "precision": 0.8661,
+        "recall": 0.951,
+        "f1": 0.9065,
+        "support": 102
+      },
+      "netral": {
+        "precision": 0.3684,
+        "recall": 0.1892,
+        "f1": 0.25,
+        "support": 37
+      },
+      "positif": {
+        "precision": 0.8817,
+        "recall": 0.9255,
+        "f1": 0.903,
+        "support": 161
+      }
+    }
+  },
+  "all_models_vs_manual": {
+    "Naive Bayes (Complement)": {
+      "accuracy": 0.84,
+      "f1_macro": 0.6258,
+      "cohen_kappa": 0.7102,
+      "confusion": [
+        [
+          99,
+          0,
+          3
+        ],
+        [
+          20,
+          2,
+          15
+        ],
+        [
+          8,
+          2,
+          151
+        ]
+      ],
+      "per_class": {
+        "negatif": {
+          "precision": 0.7795,
+          "recall": 0.9706,
+          "f1": 0.8646,
+          "support": 102
+        },
+        "netral": {
+          "precision": 0.5,
+          "recall": 0.0541,
+          "f1": 0.0976,
+          "support": 37
+        },
+        "positif": {
+          "precision": 0.8935,
+          "recall": 0.9379,
+          "f1": 0.9152,
+          "support": 161
+        }
+      }
+    },
+    "SVM (Linear)": {
+      "accuracy": 0.8433,
+      "f1_macro": 0.6865,
+      "cohen_kappa": 0.7217,
+      "confusion": [
+        [
+          97,
+          3,
+          2
+        ],
+        [
+          12,
+          7,
+          18
+        ],
+        [
+          3,
+          9,
+          149
+        ]
+      ],
+      "per_class": {
+        "negatif": {
+          "precision": 0.8661,
+          "recall": 0.951,
+          "f1": 0.9065,
+          "support": 102
+        },
+        "netral": {
+          "precision": 0.3684,
+          "recall": 0.1892,
+          "f1": 0.25,
+          "support": 37
+        },
+        "positif": {
+          "precision": 0.8817,
+          "recall": 0.9255,
+          "f1": 0.903,
+          "support": 161
+        }
+      }
+    },
+    "Logistic Regression": {
+      "accuracy": 0.83,
+      "f1_macro": 0.6923,
+      "cohen_kappa": 0.7037,
+      "confusion": [
+        [
+          98,
+          3,
+          1
+        ],
+        [
+          12,
+          9,
+          16
+        ],
+        [
+          6,
+          13,
+          142
+        ]
+      ],
+      "per_class": {
+        "negatif": {
+          "precision": 0.8448,
+          "recall": 0.9608,
+          "f1": 0.8991,
+          "support": 102
+        },
+        "netral": {
+          "precision": 0.36,
+          "recall": 0.2432,
+          "f1": 0.2903,
+          "support": 37
+        },
+        "positif": {
+          "precision": 0.8931,
+          "recall": 0.882,
+          "f1": 0.8875,
+          "support": 161
+        }
+      }
+    }
+  }
+}
