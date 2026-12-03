@@ -112,6 +112,8 @@ final_project_datmin/
 │   ├── model_word_explainer.joblib            # Model Logistic Regression kata/bigram untuk explainability
 │   └── *.csv / *.json                         # Seluruh tabel metrik, EDA, validasi, error, dan topik bisnis
 └── docs/
+    ├── scraping/
+    │   └── 00_log_scraping_playstore.ipynb    # Arsip log asli scraping Google Play Store (25 Nov 2026)
     └── laporan/
         ├── FP_DM_A_02_LAPORAN_FINAL.docx      # Laporan lengkap Bab I–V, Daftar Pustaka & Lampiran
         └── FP_DM_A_02_TAUTAN_STREAMLIT.docx   # Berkas tautan aplikasi Streamlit & repositori GitHub
