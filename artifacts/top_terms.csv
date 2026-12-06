@@ -1,0 +1,37 @@
+label,rank,term,coef
+negatif,1,tidak bisa,5.450622647894611
+negatif,2,error,3.874560643242568
+negatif,3,lama,3.0458090435507557
+negatif,4,tingkat aman,2.9556449496644195
+negatif,5,gila,2.9190732875818703
+negatif,6,atas,2.6095853015743713
+negatif,7,lemot,2.5911677692157427
+negatif,8,parah,2.384960957673962
+negatif,9,lama banget,2.3002077909622987
+negatif,10,belum masuk,2.3000419577940874
+negatif,11,bug,2.2379613332236556
+negatif,12,gagal,2.2020196961074645
+netral,1,broker mantap,4.312055829129519
+netral,2,bagus tapi,3.662269406783607
+netral,3,lebih tingkat,3.378681695974216
+netral,4,pakai bibit,3.1942276067918742
+netral,5,sangat rekomendasi,2.7896283845769227
+netral,6,beli mudah,2.771633157742561
+netral,7,mudah investasi,2.6667102236728035
+netral,8,tapi tari,2.555458452651613
+netral,9,tapi verifikasi,2.4931352110072744
+netral,10,tak ribet,2.4571587393612955
+netral,11,anti ribet,2.417969080755497
+netral,12,baik sangat,2.414286892869751
+positif,1,mantap,4.839386806727597
+positif,2,bagus,4.821455389809329
+positif,3,good,4.064626738517634
+positif,4,terbaik,3.689804124544161
+positif,5,best,3.254352397342818
+positif,6,tidak ribet,3.2128873564131926
+positif,7,keren,3.2035513459927327
+positif,8,cepat,3.095689376675294
+positif,9,top,2.938050817412128
+positif,10,buat mula,2.8942962023250156
+positif,11,jangan error,2.883536819759258
+positif,12,cuan,2.743564780741921

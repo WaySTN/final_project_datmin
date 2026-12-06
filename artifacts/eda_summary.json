@@ -1,0 +1,14 @@
+{
+  "n_rows": 10000,
+  "n_cols": 4,
+  "missing": {
+    "reviewId": 0,
+    "content": 0,
+    "at": 0,
+    "appVersion": 1731
+  },
+  "n_empty_text": 0,
+  "n_duplicate_text": 1952,
+  "date_min": "2024-04-01 02:49:44",
+  "date_max": "2026-11-24 09:13:09"
+}

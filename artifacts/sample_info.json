@@ -1,0 +1,8 @@
+{
+  "scrape_time": "2026-11-25 11:35:04 UTC (18:35 WIB)",
+  "date_start": "2024-04-01 00:00:00",
+  "date_end": "2026-11-25",
+  "n_scraped_total": 10400,
+  "n_pool_in_range": 10228,
+  "n_sampled": 10000
+}
