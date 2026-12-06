@@ -1,6 +1,6 @@
 # 📈 Analisis Sentimen Ulasan Aplikasi Stockbit (Google Play Store) — SEMMA & Perbandingan Algoritma Klasifikasi
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ISI-TAUTAN.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://finalprojectdatmin-cwckcz2nxhyfrfecetuntz.streamlit.app/)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.6.1-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
 [![Framework](https://img.shields.io/badge/Methodology-SEMMA-0F766E)](#-alur-semma)
@@ -104,22 +104,26 @@ Pemetaan `7.267` ulasan bersih ke 7 aspek layanan (kamus kata kunci; satu ulasan
 5. **🔮 Prediksi Sentimen** — Prediksi ulasan baru beserta probabilitas, perbandingan 3 model, pembanding leksikon, tahapan pra-pemrosesan, kata pemicu, dan prediksi massal lewat CSV.
 6. **💼 Implikasi Bisnis** — Tiga bulan lonjakan ulasan, peta prioritas 7 aspek layanan, dan matriks rekomendasi.
 
-Aplikasi tidak melatih ulang model. Semua angka dan model dibaca dari folder `artifacts/` hasil notebook, dan fungsi pra-pemrosesan di `app.py` merupakan salinan langsung dari notebook, sehingga hasilnya sama dengan laporan.
+Aplikasi tidak melatih ulang model. Semua angka dan model dibaca dari folder `artifacts/` hasil notebook, dan fungsi pra-pemrosesan di `FP-DM-A-02-KODEPROGRAM-2.py` merupakan salinan langsung dari notebook, sehingga hasilnya sama dengan laporan.
 
 ---
 
 ## 📁 Struktur Repositori
 
+Penamaan berkas mengikuti panduan Final Project: `FP-DM-[KELAS]-[NO. KELOMPOK]-[JENIS LUARAN]`. Kode program terdiri dari dua berkas, sehingga diberi nomor urut; README ini berfungsi sebagai berkas READ-ME.
+
 ```text
-├── app.py                              # Aplikasi Streamlit (dashboard + prediksi)
-├── FP-DM-A-02-KODEPROGRAM.ipynb        # Notebook utama: seluruh proses SEMMA (Cell 1–54)
+├── README.md                           # READ-ME: penjelasan setiap berkas dan cara menjalankan
+├── FP-DM-A-02-REPORT.pdf               # Laporan Bab I–V, daftar pustaka, lampiran
+├── FP-DM-A-02-KODEPROGRAM-1.ipynb      # Kode program 1: seluruh proses SEMMA (Cell 1–54)
+├── FP-DM-A-02-KODEPROGRAM-2.py         # Kode program 2: aplikasi Streamlit (main file saat deploy)
+├── FP-DM-A-02-LINKSTREAMLIT.pdf        # Tautan aplikasi Streamlit
 ├── requirements.txt                    # Library aplikasi (scikit-learn harus 1.6.1, sama dengan notebook)
-├── README.md
 ├── data/
 │   ├── FP-DM-A-02-DATASET.csv          # Dataset mentah hasil scraping (10.000 ulasan)
-│   └── validasi_manual.csv             # 300 ulasan data uji berlabel manual
-└── artifacts/                          # Hasil notebook (Cell 12–52)
-    ├── figures/alur_semma.png          # Diagram alur SEMMA
+│   └── validasi_manual.csv             # 300 ulasan data uji berlabel manual (dibaca Cell 45–46)
+└── artifacts/                          # Hasil kode program 1 (Cell 12–52), dibaca kode program 2
+    ├── figures/alur_semma.png
     ├── models.joblib                   # 3 model terlatih (pipeline TF-IDF + classifier)
     ├── preprocess_resources.joblib     # Leksikon, kamus gaul, stopword, aturan, cache stemming
     ├── meta.json, sample_info.json     # Ringkasan sampel, funnel, distribusi label
@@ -133,16 +137,16 @@ Aplikasi tidak melatih ulang model. Semua angka dan model dibaca dari folder `ar
 
 ## ⚙️ Cara Menjalankan
 
-**Aplikasi Streamlit (lokal)**
+**1. Kode program 1 (notebook)** — buka `FP-DM-A-02-KODEPROGRAM-1.ipynb` di Google Colab dan jalankan dari atas ke bawah. Unggah `data/FP-DM-A-02-DATASET.csv` saat diminta Cell 3b dan `data/validasi_manual.csv` saat diminta Cell 45. Scraping otomatis dilewati jika dataset sudah ada, sehingga hasilnya dapat direproduksi. Cell 54 mengunduh seluruh artefak dalam satu ZIP.
+
+**2. Kode program 2 (Streamlit, lokal)**
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run FP-DM-A-02-KODEPROGRAM-2.py
 ```
 
-**Notebook** — buka `FP-DM-A-02-KODEPROGRAM.ipynb` di Google Colab dan jalankan dari atas ke bawah. Scraping otomatis dilewati jika `data/FP-DM-A-02-DATASET.csv` sudah ada, sehingga hasilnya dapat direproduksi. Cell 54 mengunduh seluruh artefak dalam satu ZIP.
-
-**Deploy ke Streamlit Community Cloud** — pilih repository ini, branch yang berisi berkas, *Main file path* `app.py`, dan Python **3.13** pada *Advanced settings*. Akun yang melakukan deploy harus memiliki akses admin pada repository.
+**Deploy ke Streamlit Community Cloud** — pilih repository ini, branch yang berisi berkas, *Main file path* `FP-DM-A-02-KODEPROGRAM-2.py`, dan Python **3.13** pada *Advanced settings*. Akun yang melakukan deploy harus memiliki akses admin pada repository.
 
 ---
 
