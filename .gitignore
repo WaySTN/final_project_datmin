@@ -1,19 +1,16 @@
-# Python caches
+# Python & Jupyter caches
 __pycache__/
 *.py[cod]
 *$py.class
-*.egg-info/
-.pytest_cache/
-
-# Jupyter
 .ipynb_checkpoints/
+.pytest_cache/
 
 # Virtual environments
 .venv/
 venv/
 env/
 
-# OS & Editor temporary files
+# OS & Office temporary/working files
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -21,3 +18,4 @@ desktop.ini
 ~$*.xlsx
 *.tmp
 *.log
+ANALISIS SENTIMEN *.docx

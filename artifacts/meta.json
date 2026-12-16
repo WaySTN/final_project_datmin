@@ -1,0 +1,44 @@
+{
+  "sample_info": {
+    "scrape_time": "2026-11-25 11:35:04 UTC (18:35 WIB)",
+    "date_start": "2024-04-01 00:00:00",
+    "date_end": "2026-11-25",
+    "n_scraped_total": 10400,
+    "n_pool_in_range": 10228,
+    "n_sampled": 10000
+  },
+  "funnel": [
+    {
+      "tahap": "Dataset mentah (sampel)",
+      "jumlah": 10000
+    },
+    {
+      "tahap": "Setelah hapus kosong & duplikat (langkah 1)",
+      "jumlah": 8048
+    },
+    {
+      "tahap": "Setelah pembersihan, ulasan tanpa kata dibuang (langkah 2-4)",
+      "jumlah": 8008
+    },
+    {
+      "tahap": "Setelah stopword removal & stemming, teks kosong dibuang (langkah 6)",
+      "jumlah": 7985
+    },
+    {
+      "tahap": "Setelah hapus duplikat teks hasil stemming",
+      "jumlah": 7267
+    }
+  ],
+  "label_distribution": {
+    "negatif": 2682,
+    "netral": 682,
+    "positif": 3903
+  },
+  "lexicon_final_size": 8951,
+  "n_protected_stemming": 74,
+  "n_train": 5813,
+  "n_test": 1454,
+  "best_model": "SVM (Linear)",
+  "generated_at": "2026-12-06 00:55:37.171831",
+  "python": "3.13.18"
+}

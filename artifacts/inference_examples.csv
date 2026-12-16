@@ -1,0 +1,6 @@
+teks,teks_stem,prediksi,keyakinan_LR,label_leksikon,kata_pemicu
+"Aplikasi sangat bagus, user friendly, dan mempermudah pemula belajar saham!",sangat bagus user friendly mempermudah mula ajar saham,positif,99.5,positif (+4),"[('bagus', 0.78), ('friendly', 0.73), ('user friendly', 0.39)]"
+"Parah banget tiap jam 9 pagi pas open market selalu error dan reconnecting terus, bikin rugi!",parah banget tiap jam pagi pas open market selalu error reconnecting terus bikin rugi,negatif,99.9,negatif (-11),"[('error', 0.5), ('parah', 0.48), ('rugi', 0.25)]"
+"Fitur chart lengkap dan bagus, tapi sayangnya withdraw ke RDN lama banget dan CS tidak balas.",fitur chart lengkap bagus tapi sayang withdraw rdn lama banget cs tidak balas,negatif,94.3,negatif (-5),"[('lama banget', 0.46), ('cs tidak', 0.44), ('lama', 0.43)]"
+Cara ikut RUPS di emiten dan lihat jadwal dividen di Stockbit bagaimana ya?,cara ikut rups emiten lihat jadwal dividen bagaimana,netral,58.7,negatif (-3),"[('bagaimana', 0.34), ('lihat', 0.32), ('emiten', 0.28)]"
+"Stockbit layak dapat bintang 10, luar biasa mantap dan tidak ada bug!",layak bintang luar biasa mantap tidak ada bug,negatif,89.5,positif (+4),"[('bug', 0.65), ('biasa', 0.44), ('luar', 0.35)]"
